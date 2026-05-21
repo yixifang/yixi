@@ -1,0 +1,3 @@
+# 线上项目部署要求
+gunicorn
+psycopg2
